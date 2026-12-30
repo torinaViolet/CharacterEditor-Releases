@@ -1,227 +1,229 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-scene="day">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#6d5dfc">
-  <meta name="description" content="Character Editor 是一体化角色创作、世界构建与 AI 协作工作台。">
-  <meta property="og:title" content="Character Editor">
-  <meta property="og:description" content="角色创作、世界构建与 AI 协作，在同一张工作台完成。">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>白日梦社 · AI 角色创作与互动故事</title>
+  <meta name="description" content="用白日梦社创作角色卡、编排世界书，和 AI 一起续写故事，试玩互动游戏。下载 Windows x64 与 Android ARM64 正式版或独立的 2.0 预览版。">
+  <link rel="canonical" href="https://bairimengshe.com/">
+  <meta property="og:title" content="白日梦社 · 让笔下的角色，走进你的世界">
+  <meta property="og:description" content="从写下第一句开场白，到和角色一起体验不同结局。Windows 和 Android 现已开放下载。">
+  <meta property="og:image" content="https://bairimengshe.com/assets/social.png">
+  <meta property="og:url" content="https://bairimengshe.com/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://torinaviolet.github.io/CharacterEditor-Releases/assets/og.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <title>Character Editor — 角色创作工作台</title>
-  <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#f8fbff">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <script src="scene.js"></script>
+  <link rel="stylesheet" href="home.css">
+  <script defer src="home.js"></script>
 </head>
-<body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-
-  <a class="upgrade-banner" href="#upgrade">
-    <strong>Android v1.6.0 及更早：升级前请先备份数据</strong>
-    <span>旧签名版本无法覆盖安装；v1.6.3 及以上可以在应用内直接升级到 v1.7.3</span>
-    <em>查看步骤 →</em>
-  </a>
-
-  <header class="site-header" aria-label="主导航">
-    <a class="brand" href="#top" aria-label="Character Editor 首页">
-      <img src="assets/icon.png" alt="" width="38" height="38">
-      <span>Character Editor</span>
-    </a>
-    <nav>
-      <a href="#features">功能</a>
-      <a href="#capabilities">能力</a>
-      <a href="#download">下载</a>
-      <a href="script-api.html">脚本 API</a>
-      <a href="#changelog">更新日志</a>
-    </nav>
+<body id="top">
+  <a href="#main" class="skip">跳到正文</a>
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="logo" href="#top" aria-label="白日梦社首页"><img src="assets/mark.svg" width="39" height="39" alt="">白日梦社</a>
+      <nav id="nav" aria-label="主导航">
+        <a href="#features">产品体验</a>
+        <a href="#download">下载</a>
+        <a href="#changelog">更新日志</a>
+        <a href="script-api.html">脚本文档</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="scene" title="切换昼夜" aria-label="切换到夜景"><span></span></button>
+        <a class="community-link" href="https://community.bairimengshe.com/">进入社区 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M6 18 18 6M6 6h12v12"/></svg></a>
+        <button class="nav-toggle" aria-label="打开导航" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
   </header>
-
-  <main id="top">
-    <section class="hero section-shell">
-      <div class="hero-copy">
-        <div class="eyebrow"><span></span> 为角色创作者打造</div>
-        <h1>让角色、世界与灵感<br><em>在同一处生长</em></h1>
-        <p class="hero-lead">Character Editor 将角色卡、世界书、预设、AI 助手与 RP 创作整合为一张安静而强大的工作台。</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/CharacterEditor-Windows-x64-setup.exe">
-            <span>下载 Windows 正式版</span>
-            <small>v1.7.3</small>
-          </a>
-          <a class="button button-secondary" href="#features">了解功能</a>
-          <a class="alpha-jump" href="#alpha">试用 2.0 Alpha →</a>
+  <main id="main">
+    <section class="hero" aria-labelledby="tagline">
+      <div class="panorama" aria-hidden="true"></div>
+      <div class="wrap intro">
+        <a class="news" href="#alpha"><span>2.0</span>预览版现已开放体验 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m9 5 7 7-7 7"/></svg></a>
+        <h1 id="tagline">让笔下的角色，<br>走进你的<span>世界</span>。</h1>
+        <p>写一张角色卡，搭建一个世界。<br>和 AI 一起，在每次对话里续写故事。</p>
+        <div class="hero-links">
+          <a class="btn solid" href="#download"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>下载正式版</a>
+          <a class="btn soft" href="#alpha"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M10 3Q11 11 19 12Q11 13 10 21Q9 13 1 12Q9 11 10 3ZM19 2v6m-3-3h6m-3 11v5m-2.5-2.5h5"/></svg>体验预览版</a>
         </div>
-        <div class="trust-row" aria-label="产品特性">
-          <span>本地优先</span><i></i><span>免费使用</span><i></i><span>持续更新</span>
-        </div>
-      </div>
-
-      <div class="app-stage" aria-label="Character Editor 界面示意">
-        <div class="app-window">
-          <div class="window-bar">
-            <div class="window-brand"><img src="assets/icon.png" alt=""><span>Character Editor</span></div>
-            <div class="window-actions"><b></b><b></b><b></b></div>
-          </div>
-          <div class="window-body">
-            <aside class="mock-sidebar">
-              <div class="mock-search"></div>
-              <div class="mock-nav active"><span>✦</span> 角色</div>
-              <div class="mock-nav"><span>◈</span> 世界书</div>
-              <div class="mock-nav"><span>≋</span> 预设</div>
-              <div class="mock-nav"><span>◇</span> AI 助手</div>
-              <div class="mock-avatar-row"><div></div><p></p></div>
-              <div class="mock-avatar-row"><div></div><p></p></div>
-              <div class="mock-avatar-row"><div></div><p></p></div>
-            </aside>
-            <div class="mock-editor">
-              <div class="editor-head"><div><small>正在编辑</small><strong>赛琳娜 · 星海旅人</strong></div><button>保存角色</button></div>
-              <div class="editor-grid">
-                <div class="portrait"><div class="portrait-glow"></div><span>✦</span></div>
-                <div class="fields"><label>角色描述</label><div class="field tall"><p></p><p></p><p class="short"></p></div><label>性格与场景</label><div class="field"><p></p><p class="short"></p></div></div>
-              </div>
-              <div class="assistant-card"><div class="spark">✦</div><div><strong>AI 助手</strong><p>世界观与角色设定已准备就绪</p></div><span>6 项能力</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="float-card float-left"><span>◈</span><div><b>世界书已连接</b><small>12 条活跃设定</small></div></div>
-        <div class="float-card float-right"><span>⌁</span><div><b>Skills + MCP</b><small>能力按需启用</small></div></div>
+        <div class="support"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path fill="currentColor" d="M2 5l8-1.2v7.4H2zm9.6-1.5L22 2v9.2H11.6zM2 12.8h8v7.4L2 19zm9.6 0H22V22l-10.4-1.5z"/></svg> Windows x64 <i></i> <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 18A11 11 0 0 1 6 9L4 5.3a.75.75 0 0 1 1.3-.75l2.1 3.8q4.6-2 9.2 0l2.1-3.8a.75.75 0 0 1 1.3.75L18 9a11 11 0 0 1 5 9Zm5-5a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0m9.8 0a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0"/></svg> Android ARM64</div>
       </div>
     </section>
-
-    <section class="intro section-shell" id="features">
-      <div class="section-kicker">一张完整的创作工作台</div>
-      <h2>从第一句设定，到一整个世界</h2>
-      <p class="section-copy">不再在零散工具之间来回切换。创作资产、对话体验与 AI 能力拥有清晰边界，也能在需要时自然协作。</p>
-      <div class="feature-grid">
-        <article class="feature feature-wide">
-          <div class="feature-icon">✦</div>
-          <div><h3>角色卡创作</h3><p>编辑角色描述、性格、场景、开场白与扩展字段，并保持 SillyTavern 角色卡兼容体验。</p></div>
-          <div class="mini-character"><div class="mini-face">✦</div><div><b>角色资料</b><span>设定完整度 86%</span><i><em></em></i></div></div>
-        </article>
-        <article class="feature">
-          <div class="feature-icon">◈</div><h3>世界书与预设</h3><p>独立维护世界知识、提示词顺序和模型参数，移动端也拥有清晰的列表与详情体验。</p>
-        </article>
-        <article class="feature">
-          <div class="feature-icon">◇</div><h3>AI 助手与 RP</h3><p>同一套角色资产既可用于创作辅助，也能直接进入支持分支与上下文管理的角色扮演。</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="capability-section" id="capabilities">
-      <div class="section-shell capability-inner">
+    <section aria-labelledby="features-title" id="features" class="wrap showcase">
+      <div class="heading">
         <div>
-          <div class="section-kicker light">能力，由你决定何时启用</div>
-          <h2>Skills 与 MCP，<br>不是杂乱的开关</h2>
-          <p>在设置中统一维护能力，在每个助手或 RP 配置中按需选择。标准 SKILL.md、本地 stdio 与 Streamable HTTP MCP 都拥有明确的作用域和确认策略。</p>
-          <ul>
-            <li><span>✓</span> Skill 富文本编辑、导入与导出</li>
-            <li><span>✓</span> MCP 工具逐项授权与执行确认</li>
-            <li><span>✓</span> 内置目录沙箱保护的本地文件服务</li>
-          </ul>
+          <p class="eyebrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M3 21 16 8M6 18l.7-5.6A9 9 0 0 1 10 6.6C13 4.4 17 3.5 21 3c-.4 3.4-1 6.9-2.7 9.5l-4.1.9 2.3 1.3Q14 18 6 18Z"/></svg> 2.0 预览版实拍</p>
+          <h2 id="features-title">故事从哪里开始？</h2>
         </div>
-        <div class="capability-stack">
-          <div class="cap-card"><div class="cap-top"><span class="cap-icon violet">S</span><div><b>世界观写作规范</b><small>Skill · 按需读取</small></div><i class="switch on"></i></div><p>帮助助手保持术语、叙事视角与世界规则一致。</p></div>
-          <div class="cap-card shifted"><div class="cap-top"><span class="cap-icon blue">M</span><div><b>本地文件</b><small>MCP · 6 个工具</small></div><i class="switch on"></i></div><div class="tool-pills"><span>读取目录</span><span>读取文本</span><span class="confirm">写入需确认</span></div></div>
-          <div class="cap-card shifted-more"><div class="cap-top"><span class="cap-icon coral">P</span><div><b>当前助手配置</b><small>2 Skills · 1 MCP</small></div><i class="status-dot"></i></div></div>
+        <div class="tabs" role="tablist" aria-label="客户端功能"><button role="tab" id="tab-editor" aria-controls="panel-editor" aria-selected="true" tabindex="0"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m15 5 4 4M4 20l5-1L21 7a1.5 1.5 0 0 0 0-2l-2-2a1.5 1.5 0 0 0-2 0L5 15Z"/></svg>写角色</button><button role="tab" id="tab-rp" aria-controls="panel-rp" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M9 4h6a7 7 0 0 1 0 14h-4l-6 3v-4.6A7 7 0 0 1 9 4ZM8 10h8M8 13h4"/></svg>聊剧情</button><button role="tab" id="tab-game" aria-controls="panel-game" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M8 6h8q4 0 5 5l1 6q0 4-4 2l-3-3H9l-3 3q-4 2-4-2l1-6q1-5 5-5Zm0 3.5v4m-2-2h4m5.5 1h.05m2.4-2h.05"/></svg>玩游戏</button><button role="tab" id="tab-studio" aria-controls="panel-studio" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>做游戏</button></div>
+      </div>
+      <div class="stage" id="capabilities">
+        <div role="tabpanel" id="panel-editor" aria-labelledby="tab-editor" >
+    <div class="explain">
+      <span class="number"><b>01</b> / 04</span>
+      <h3>从一句开场白，认识一个人</h3><p>写下性格和第一句问候，把地名、关系与旧事放进世界书。随时点「RP 试聊」，听听角色会怎么回答。</p>
+    </div>
+    <a class="screen" href="assets/editor.webp" data-photo aria-label="放大查看写角色界面">
+      <img loading="eager" decoding="async" src="assets/editor.webp" alt="角色卡编辑器中的官方示例沈清晏" width="1360" height="862"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+    </a>
+  </div>
+<div role="tabpanel" id="panel-rp" aria-labelledby="tab-rp" hidden>
+    <div class="explain">
+      <span class="number"><b>02</b> / 04</span>
+      <h3>同一场相遇，不同的走向</h3><p>在会话里接住角色的话。想试试另一种选择？回到那条消息创建分支，保留原来的故事。</p>
+    </div>
+    <a class="screen" href="assets/rp.webp" data-photo aria-label="放大查看聊剧情界面">
+      <img loading="lazy" decoding="async" src="assets/rp.webp" alt="RP 会话列表与角色开场情节" width="1360" height="862"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+    </a>
+  </div>
+<div role="tabpanel" id="panel-game" aria-labelledby="tab-game" hidden>
+    <div class="explain">
+      <span class="number"><b>03</b> / 04</span>
+      <h3>给故事多一种玩法</h3><p>选一张游戏卡，进入作者设计的场景。让对话、数值和选择一起推动剧情，每个会话都有独立存档。</p>
+    </div>
+    <a class="screen" href="assets/game.webp" data-photo aria-label="放大查看玩游戏界面">
+      <img loading="lazy" decoding="async" src="assets/game.webp" alt="游戏卡《只读》开场与角色状态" width="1360" height="862"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+    </a>
+  </div>
+<div role="tabpanel" id="panel-studio" aria-labelledby="tab-studio" hidden>
+    <div class="explain">
+      <span class="number"><b>04</b> / 04</span>
+      <h3>一边改规则，一边试玩</h3><p>在文件树中整理代码和素材。打开独立预览，检查游戏状态，调试一段对话如何改变结局。</p>
+    </div>
+    <a class="screen" href="assets/studio.webp" data-photo aria-label="放大查看做游戏界面">
+      <img loading="lazy" decoding="async" src="assets/studio.webp" alt="游戏工作台的文件树、代码和独立预览" width="1360" height="862"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+    </a>
+  </div>
+        <div class="arrows">
+          <button aria-label="上一个功能" data-move="-1"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m15 5-7 7 7 7"/></svg></button>
+          <button aria-label="下一个功能" data-move="1"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m9 5 7 7-7 7"/></svg></button>
         </div>
       </div>
     </section>
-
-    <section class="download section-shell" id="download">
-      <div class="download-card">
-        <img src="assets/icon.png" alt="Character Editor 图标" width="96" height="96">
-        <div class="download-copy"><h2>下载正式版</h2><p>Windows 与 Android 当前均为 v1.7.3。已安装的用户可以在应用内检查更新。从 Android v1.6.0 及更早版本升级前，请先阅读下方的升级须知。</p></div>
-        <div class="download-actions">
-          <a class="button button-light" href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/CharacterEditor-Windows-x64-setup.exe"><span>Windows x64</span><small>v1.7.3 · 安装包</small></a>
-          <a class="button button-android" href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/CharacterEditor-Android-arm64.apk"><span>Android ARM64</span><small>v1.7.3 · APK</small></a>
+    <section class="harbor" aria-labelledby="community-title">
+      <div class="wrap social">
+        <div class="community-copy">
+          <p class="eyebrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M2 12l10 3 10-3-5 8H7ZM12 15V2l-7 8 7 2m3-7 4 4-4 1z"/></svg> 白日梦社社区</p>
+          <h2 id="community-title">有人在等<br>你的下一章。</h2>
+          <p>把角色卡、世界书和互动游戏分享给同好。在话题里聊聊创作，也可以从别人的故事开始一场新冒险。</p>
+          <a class="btn ink" href="https://community.bairimengshe.com/">去社区逛逛 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M6 18 18 6M6 6h12v12"/></svg></a>
         </div>
+        <figure class="duo">
+          <a data-photo href="assets/community.webp" class="screen" aria-label="放大查看社区桌面版"><img loading="lazy" decoding="async" src="assets/community.webp" alt="白日梦社社区发现页的角色卡、世界书和预设" width="1216" height="778"><span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></a>
+          <a data-photo class="phone" href="assets/community-phone.webp" aria-label="放大查看社区移动版"><img loading="lazy" decoding="async" src="assets/community-phone.webp" alt="手机上的社区推荐作品与分类导航" width="412" height="908"></a>
+          <figcaption>社区页面实拍，作品与账号为演示样本</figcaption>
+        </figure>
       </div>
-      <div class="download-meta"><span>Windows 10 / 11 · x64</span><span>Android 8.0+ · ARM64</span><a href="privacy.html">隐私说明</a></div>
-      <article class="alpha-download" id="alpha" aria-labelledby="alpha-title">
+    </section>
+    <section id="download" class="wrap downloads" aria-labelledby="download-title">
+      <div class="heading">
         <div>
-          <h3 id="alpha-title">Windows 测试版 <span>2.0.0-alpha.1</span></h3>
-          <p>提前体验新的创作工作台、文件管理和 AI 助手工具。Alpha 可与正式版同时安装，使用独立的数据目录和更新渠道。</p>
+          <p class="eyebrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg> 客户端下载</p>
+          <h2 id="download-title">选择适合你的版本</h2>
         </div>
-        <div class="alpha-actions">
-          <a class="button button-secondary" href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/alpha/2.0.0-alpha.1/CharacterEditor-2.0.0-alpha.1-Windows-x64-setup.exe">下载 Windows x64 测试版</a>
-          <small>9.46 MB · <a href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/alpha/2.0.0-alpha.1/CharacterEditor-2.0.0-alpha.1-Windows-x64-setup.exe.sha256">SHA-256 校验值</a></small>
-        </div>
-      </article>
-    </section>
-
-    <section class="upgrade section-shell" id="upgrade">
-      <div class="section-kicker warn">升级须知</div>
-      <h2>旧版 Android 的迁移说明</h2>
-      <p class="section-copy upgrade-lead">Android v1.6.0 及更早版本使用不同的签名，无法直接覆盖安装当前版本。卸载旧版会清空应用内数据，请先按下面的步骤导出并备份。v1.6.3 及以上版本沿用同一签名，可以直接在应用内升级。</p>
-
-      <div class="upgrade-grid">
-        <article class="upgrade-card">
-          <div class="upgrade-head"><span class="upgrade-badge win">Windows</span><b>正常更新</b></div>
-          <p>v1.6.1 及以上：在「设置 → 软件更新」中直接升级。</p>
-          <p>v1.6.0 及更早：内置的仍是旧签名公钥，应用内「检查更新」会验证失败，请下载安装包直接运行，覆盖安装即可。</p>
-          <p class="upgrade-note ok">本地数据保存在安装目录之外，覆盖安装不受影响。</p>
-          <a class="button button-secondary" href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/CharacterEditor-Windows-x64-setup.exe">下载 Windows 安装包</a>
+        <a class="subtle" href="#upgrade"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M12 8h.01M12 12v4M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0Z"/></svg> 从老版本升级？先看备份指南</a>
+      </div>
+      <div class="versions">
+        <article id="stable" aria-labelledby="stable-title">
+          <div class="version-title"><h3 id="stable-title">正式版</h3><span>v1.7.4</span></div>
+          <p>日常创作与对话。沿用 Character Editor 的数据和更新通道，新增可选的预览版入口。</p>
+          <div class="package">
+    <a href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/1.7.4/CharacterEditor-1.7.4-Windows-x64-setup.exe" download aria-label="下载 Windows x64 版 1.7.4">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path fill="currentColor" d="M2 5l8-1.2v7.4H2zm9.6-1.5L22 2v9.2H11.6zM2 12.8h8v7.4L2 19zm9.6 0H22V22l-10.4-1.5z"/></svg><span>Windows x64<small>EXE · 8.1 MiB</small></span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
+    </a>
+    <details><summary>SHA-256 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m5 9 7 7 7-7"/></svg></summary><div class="checksum">
+      <code>28503e0f82dcfa96c0a4baf1f665976d4d33016a52eed6f4406c6fc6171c5557</code><button data-hash="28503e0f82dcfa96c0a4baf1f665976d4d33016a52eed6f4406c6fc6171c5557" aria-label="复制 Windows x64 版 1.7.4 的 SHA-256"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M11 8h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2ZM5 16H4a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></button>
+    </div></details>
+  </div>
+<div class="package">
+    <a href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/1.7.4/CharacterEditor-1.7.4-Android-arm64.apk" download aria-label="下载 Android ARM64 版 1.7.4">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 18A11 11 0 0 1 6 9L4 5.3a.75.75 0 0 1 1.3-.75l2.1 3.8q4.6-2 9.2 0l2.1-3.8a.75.75 0 0 1 1.3.75L18 9a11 11 0 0 1 5 9Zm5-5a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0m9.8 0a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0"/></svg><span>Android ARM64<small>APK · 24.4 MiB</small></span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
+    </a>
+    <details><summary>SHA-256 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m5 9 7 7 7-7"/></svg></summary><div class="checksum">
+      <code>67445f14e5b1047ffc6ef98f552c5a8f5da281739f1e0e8003fbe7b6c253dedf</code><button data-hash="67445f14e5b1047ffc6ef98f552c5a8f5da281739f1e0e8003fbe7b6c253dedf" aria-label="复制 Android ARM64 版 1.7.4 的 SHA-256"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M11 8h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2ZM5 16H4a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></button>
+    </div></details>
+  </div>
         </article>
-
-        <article class="upgrade-card danger">
-          <div class="upgrade-head"><span class="upgrade-badge droid">Android</span><b>仅 v1.6.0 及更早：先导出，再重装</b></div>
+        <article id="alpha" aria-labelledby="alpha-title">
+          <div class="version-title"><h3 id="alpha-title">预览版</h3><span>v2.0.0-alpha.4</span></div>
+          <p>面向内测用户，也欢迎你提前体验。可与正式版并排安装，数据独立，功能仍在调整。</p>
+          <div class="package">
+    <a href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/alpha/2.0.0-alpha.4/CharacterEditor-2.0.0-alpha.4-Windows-x64-setup.exe" download aria-label="下载 Windows x64 版 2.0.0-alpha.4">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path fill="currentColor" d="M2 5l8-1.2v7.4H2zm9.6-1.5L22 2v9.2H11.6zM2 12.8h8v7.4L2 19zm9.6 0H22V22l-10.4-1.5z"/></svg><span>Windows x64<small>EXE · 16.9 MiB</small></span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
+    </a>
+    <details><summary>SHA-256 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m5 9 7 7 7-7"/></svg></summary><div class="checksum">
+      <code>4a27c7340fd8b910e08aae1baf3203269db4ff1660dc84bd697aa5e5bee9f396</code><button data-hash="4a27c7340fd8b910e08aae1baf3203269db4ff1660dc84bd697aa5e5bee9f396" aria-label="复制 Windows x64 版 2.0.0-alpha.4 的 SHA-256"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M11 8h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2ZM5 16H4a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></button>
+    </div></details>
+  </div>
+<div class="package">
+    <a href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/alpha/2.0.0-alpha.4/CharacterEditor-2.0.0-alpha.4-Android-arm64.apk" download aria-label="下载 Android ARM64 版 2.0.0-alpha.4">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 18A11 11 0 0 1 6 9L4 5.3a.75.75 0 0 1 1.3-.75l2.1 3.8q4.6-2 9.2 0l2.1-3.8a.75.75 0 0 1 1.3.75L18 9a11 11 0 0 1 5 9Zm5-5a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0m9.8 0a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0"/></svg><span>Android ARM64<small>APK · 33.5 MiB</small></span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
+    </a>
+    <details><summary>SHA-256 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m5 9 7 7 7-7"/></svg></summary><div class="checksum">
+      <code>33fd354a43c442a721a09c2ae071cf579c4b51c9bae32bd2da22a1a4dbc786c4</code><button data-hash="33fd354a43c442a721a09c2ae071cf579c4b51c9bae32bd2da22a1a4dbc786c4" aria-label="复制 Android ARM64 版 2.0.0-alpha.4 的 SHA-256"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M11 8h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2ZM5 16H4a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></button>
+    </div></details>
+  </div>
+        </article>
+      </div>
+      <div class="advice"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m12 2 8 3v5c0 5-2 9-8 12-6-3-8-7-8-12V5ZM8 11l3 3 5-5"/></svg> <p>正式版只会自动检查正式更新。试用 2.0 前，请先备份重要作品，再把副本导入预览版。使用 AI 功能需要自行配置模型服务。</p></div>
+    </section>
+    <section id="changelog" class="wrap notes" aria-labelledby="changes-title">
+      <div><p class="eyebrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M3 5v5h5M3.5 9a9 9 0 1 1 .7 8M12 7v6l4 2"/></svg> 更新日志</p><h2 id="changes-title">最近有什么新变化</h2></div>
+      <div class="log">
+        <details open>
+          <summary>正式版 v1.7.4<span>可选预览入口</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m5 9 7 7 7-7"/></svg></summary>
+          <p>在设置的更新页面点「查看预览版」，可以先了解 2.0，再决定是否下载。继续使用 1.7 系列无需更改任何设置。</p>
+        </details>
+        <details>
+          <summary>预览版 v2.0.0-alpha.4<span>创作与游玩</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m5 9 7 7 7-7"/></svg></summary>
+          <p>用 AI 助手跨文件修改项目、回滚改动，或在任务进行中追加指引。打开游戏工作台可以边写边试玩，还能把预览和调试窗口单独打开。</p>
+          <p>在社区发现作品，按作者开放的权限在线游玩。在线会话支持搜索、回溯和分支，部分脚本与提示词功能受限。Windows 与 Android 均提供独立安装包。</p>
+        </details>
+        <details>
+          <summary>正式版 v1.7.3<span>流式排版</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m5 9 7 7 7-7"/></svg></summary>
+          <p>统一了流式回复、历史消息和编辑器中的 Markdown 显示。生成中可以查看公式、表格、代码及图形，思考小窗口会保留到消息完整输出。</p>
+        </details>
+        <details id="upgrade">
+          <summary>老版本升级指南<span>备份与安装</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m5 9 7 7 7-7"/></svg></summary>
+          <p>更新前请导出重要数据。Windows v1.6.0 及更早版本需要手动下载一次正式版安装包，直接覆盖安装。Android v1.6.3 及以上可在应用内升级正式版。</p>
+          <p><strong>Android v1.6.0 及更早版本的签名已更换。请先导出并核对备份，最后再卸载。</strong></p>
           <ol>
-            <li>在旧版里导出需要的数据：RP 与 AI 助手会话列表中的「备份全部」、角色卡、世界书、预设、正则、自己的 Skill，以及 AI 工作空间里的文件夹。</li>
-            <li>把导出的文件复制出来。旧版会把它们存进「内部存储/Android/data/com.character_editor.app/files/Download」，<strong>卸载时这里会被一起删除</strong>。可以用数据线连接电脑复制，也可以用手机自带的文件管理器移到「下载」文件夹（部分手机不允许访问 Android/data，这时请用电脑）。</li>
-            <li>卸载旧版，下载并安装最新版。</li>
-            <li>把文件放回手机的「下载」文件夹，先导入角色卡，再导入会话并绑定到对应的角色；世界书、预设、正则和 Skill 按原来的方式导入。</li>
+            <li>分别在 RP 和 AI 助手会话列表选择「备份全部」，再导出角色卡、世界书、正则、预设、自建 Skill 和工作空间文件夹。</li>
+            <li>把 <code>内部存储/Android/data/com.character_editor.app/files/Download</code> 里的文件复制到电脑或应用目录外的公共下载文件夹。卸载会删除原位置的文件。</li>
+            <li>确认副本能打开，再卸载旧版，安装新版并导入备份。长期记忆、供应商、密钥、MCP 服务和其他偏好需要重新配置。</li>
           </ol>
-          <p class="upgrade-note danger">从旧签名版本重装时，AI 助手的长期记忆、模型与供应商配置（包括 API Key）、MCP 服务和偏好设置需要在新版中重新设置。</p>
-          <p>装上 v1.6.3 或更新的版本之后，Android 的后续更新可以直接覆盖安装。</p>
-          <a class="button button-secondary" href="https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/CharacterEditor-Android-arm64.apk">下载 Android APK（v1.7.3）</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="changelog section-shell" id="changelog">
-      <div><div class="section-kicker">更新日志</div><h2>v1.7.3 做了什么</h2></div>
-      <div class="changelog-list">
-        <article>
-          <h3>Markdown 从生成到完成保持一致</h3>
-          <p>流式回复、历史消息与编辑器预览共用排版，公式、表格、代码和安全 HTML 的显示不再随回复结束而改变。</p>
-        </article>
-        <article>
-          <h3>思考小窗口也支持 Markdown</h3>
-          <p>小预览就是完整思考的紧凑展开，两种状态使用相同的内容和样式。点击可查看更多，再次收起仍能看到正在生成的思考。</p>
-        </article>
-        <article>
-          <h3>思考预览跟随整条回复</h3>
-          <p>思考转为正文输出时，小窗口继续保留，直到整条回复结束。向上阅读旧思考时，新内容不会把阅读位置拉回底部。</p>
-        </article>
-        <article>
-          <h3>图形可以即时预览</h3>
-          <p>有效的 SVG 和 Mermaid 图形在生成期间即可显示。未完成的图形暂时无效时，保留最近一次有效预览。</p>
-        </article>
-        <article>
-          <h3>保留源码编辑与显示选择</h3>
-          <p>设置中可关闭生成时实时渲染 Markdown，先看源码、完成后再排版。现有源码编辑与预览切换继续保留，本版不修改角色卡或会话数据。</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="faq section-shell">
-      <div><div class="section-kicker">常见问题</div><h2>创作应该保持简单</h2></div>
-      <div class="faq-list">
-        <details><summary>Character Editor 是免费的吗？<span>＋</span></summary><p>是。公开发行仓库提供可直接下载的桌面安装包，当前不收取费用。</p></details>
-        <details><summary>我的角色和聊天数据会上传吗？<span>＋</span></summary><p>角色、世界书、预设和会话默认保存在本机。只有在你主动配置 AI 服务或 MCP 服务时，相关请求才会发送到对应服务。</p></details>
-        <details><summary>如何获得新版本？<span>＋</span></summary><p>正常情况下可以在应用设置里检查更新，也可以随时回到本页面手动下载。例外有两种：Windows v1.6.0 及更早需要手动安装一次；Android v1.6.0 及更早需要按<a href="#upgrade">升级须知</a>导出数据后重装。之后两端都恢复应用内更新。</p></details>
-        <details><summary>为什么需要手动安装或重装？<span>＋</span></summary><p>应用的更新包由一把私钥签名，安装后的版本用配套的公钥验证它。v1.6.1 起更换了这对密钥，于是旧版本手里的公钥验不过新包，Android 系统也拒绝让签名不同的包覆盖安装。这是系统层面的安全机制，只能手动处理一次。</p></details>
-        <details><summary>覆盖安装会丢数据吗？<span>＋</span></summary><p>Windows 不会。数据保存在安装目录之外，覆盖安装不会碰它，新版本启动后继续使用同一份数据。如果你把数据放在了自定义位置而新版本没有认出来，可以在应用的设置 → 存储里用「设置数据路径」重新指向它——这个操作只改指针，不会复制或删除任何文件。Android 从 v1.6.0 升级需要卸载重装，卸载会清空应用内数据，所以一定要先导出；装上 v1.6.3 或更新的版本之后，更新都是覆盖安装，不会丢数据。</p></details>
-        <details><summary>Android 为什么要卸载重装？<span>＋</span></summary><p>旧的签名密钥在开发电脑重置系统时丢失，已经无法找回，新版只能用新签名发布。我们等了两个版本，最终决定不再让 Android 用户继续留在有问题的 v1.6.0 上（例如世界书无法注入），所以在 v1.6.3 提供导出后重装的迁移方式。给你带来麻烦，非常抱歉。</p></details>
+        </details>
       </div>
     </section>
   </main>
-
-  <footer class="section-shell">
-    <a class="brand" href="#top"><img src="assets/icon.png" alt="" width="34" height="34"><span>Character Editor</span></a>
-    <p>让每一个角色，都拥有值得抵达的世界。</p>
-    <div><a href="script-api.html">脚本 API</a><a href="#changelog">更新日志</a><a href="#upgrade">升级须知</a><a href="privacy.html">隐私</a></div>
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="#top"><img src="assets/mark.svg" width="30" height="30" alt="">白日梦社</a>
+      <span>Character Editor</span>
+      <nav aria-label="相关链接">
+        <a href="script-api.html">脚本 API</a>
+        <a href="privacy.html">隐私说明</a>
+        <a href="https://community.bairimengshe.com/">社区 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M6 18 18 6M6 6h12v12"/></svg></a>
+      </nav>
+      <a href="#top" class="top" aria-label="回到顶部"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M5 12l7-7 7 7M12 5v15"/></svg></a>
+    </div>
   </footer>
+  <dialog aria-label="界面大图">
+    <div class="viewer">
+      <div class="viewer-head">
+        <span id="photo-name" aria-live="polite"></span>
+        <a target="_blank" rel="noopener" id="full">原图 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M6 18 18 6M6 6h12v12"/></svg></a>
+        <button aria-label="关闭大图" data-close autofocus><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M6 6l12 12M6 18 18 6"/></svg></button>
+      </div>
+      <img id="large" alt="">
+      <div class="viewer-buttons">
+        <button data-swipe="-1" aria-label="上一张"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m15 5-7 7 7 7"/></svg></button>
+        <span id="photo-count"></span>
+        <button data-swipe="1" aria-label="下一张"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+  <div class="status" role="status"></div>
 </body>
 </html>

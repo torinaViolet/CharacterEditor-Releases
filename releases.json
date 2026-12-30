@@ -1,0 +1,28 @@
+{
+  "stable": {
+    "version": "1.7.4",
+    "windows": {
+      "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/1.7.4/CharacterEditor-1.7.4-Windows-x64-setup.exe",
+      "bytes": 8455104,
+      "sha256": "28503e0f82dcfa96c0a4baf1f665976d4d33016a52eed6f4406c6fc6171c5557"
+    },
+    "android": {
+      "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/1.7.4/CharacterEditor-1.7.4-Android-arm64.apk",
+      "bytes": 25561454,
+      "sha256": "67445f14e5b1047ffc6ef98f552c5a8f5da281739f1e0e8003fbe7b6c253dedf"
+    }
+  },
+  "alpha": {
+    "version": "2.0.0-alpha.4",
+    "windows": {
+      "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/alpha/2.0.0-alpha.4/CharacterEditor-2.0.0-alpha.4-Windows-x64-setup.exe",
+      "bytes": 17771011,
+      "sha256": "4a27c7340fd8b910e08aae1baf3203269db4ff1660dc84bd697aa5e5bee9f396"
+    },
+    "android": {
+      "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/alpha/2.0.0-alpha.4/CharacterEditor-2.0.0-alpha.4-Android-arm64.apk",
+      "bytes": 35075846,
+      "sha256": "33fd354a43c442a721a09c2ae071cf579c4b51c9bae32bd2da22a1a4dbc786c4"
+    }
+  }
+}
