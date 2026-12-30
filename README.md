@@ -21,4 +21,17 @@ Android 1.6.0 及更早版本涉及签名变更。卸载前请按[旧版升级�
 
 安装包托管于 Cloudflare R2。官网在每个下载按钮下提供 SHA-256 校验值。Windows 更新还使用独立的更新签名校验，Android 使用 release 签名。
 
+### 核对下载文件
+
+在官网下载按钮下展开「SHA-256」并复制校验值。也可以通过[版本索引](https://bairimengshe.com/releases.json)查看每个平台的文件名、大小和校验值。请区分正式版和预览版。
+
+在 Windows 的下载目录打开 PowerShell，按实际文件名执行对应的一行。
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\CharacterEditor-2.0.0-alpha.4-Windows-x64-setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\CharacterEditor-2.0.0-alpha.4-Android-arm64.apk'
+```
+
+将输出的 `Hash` 与官网对应平台的完整校验值比对，忽略字母大小写。如果不一致，请先停止安装，从官网重新下载。
+
 这里同步官网静态文件，保留早期 GitHub Pages 链接和历史 Releases。应用源码在私有仓库维护。官网构建时从 `releases.json` 生成版本、大小、哈希和文件链接。客户端从各自的 R2 更新清单检查更新。
