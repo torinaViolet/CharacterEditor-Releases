@@ -1,12 +1,14 @@
 {
   "stable": {
-    "version": "1.7.4",
+    "version": "2.0.0",
     "windows": {
-      "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/1.7.4/CharacterEditor-1.7.4-Windows-x64-setup.exe",
-      "bytes": 8455104,
-      "sha256": "28503e0f82dcfa96c0a4baf1f665976d4d33016a52eed6f4406c6fc6171c5557"
+      "version": "2.0.0",
+      "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/2.0.0/CharacterEditor-2.0.0-Windows-x64-setup.exe",
+      "bytes": 17824983,
+      "sha256": "6d0f4b90785389f5c829d1f919d010009d58b21405ef2e1c18c6ee11e8ac020e"
     },
     "android": {
+      "version": "1.7.4",
       "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/1.7.4/CharacterEditor-1.7.4-Android-arm64.apk",
       "bytes": 25561454,
       "sha256": "67445f14e5b1047ffc6ef98f552c5a8f5da281739f1e0e8003fbe7b6c253dedf"

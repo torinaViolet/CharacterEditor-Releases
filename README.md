@@ -1,13 +1,14 @@
 # 白日梦社 · Character Editor
 
-在[白日梦社官网](https://bairimengshe.com/)查看真实界面、了解版本差异，或直接[进入社区](https://community.bairimengshe.com/)。
+在[白日梦社官网](https://bairimengshe.com/)查看界面、下载安装包，或直接[进入社区](https://community.bairimengshe.com/)。
 
-| 版本 | 支持平台 | 适合谁 |
+| 下载 | 版本 | 适用场景 |
 | --- | --- | --- |
-| [正式版 1.7.4](https://bairimengshe.com/#download) | Windows x64、Android ARM64 | 日常创作与对话，沿用正式版更新通道 |
-| [预览版 2.0.0-alpha.4](https://bairimengshe.com/#alpha) | Windows x64、Android ARM64 | 内测用户和希望抢先体验新版的用户 |
+| [Windows x64 正式版](https://bairimengshe.com/#download) | 2.0.0 | 日常创作、角色对话、社区、游戏与媒体工作台 |
+| [Android ARM64 正式版](https://bairimengshe.com/#download) | 1.7.4 | 沿用手机正式版的资料和更新通道 |
+| [独立预览版](https://bairimengshe.com/#alpha) | 2.0.0-alpha.4 | Android 试用 2.0，Windows 访问此前的预览版资料 |
 
-在正式版 1.7.4 的「设置 → 软件更新」选择「查看预览版」，可主动下载安装。两个版本能同时安装，各自保存数据、各自检查更新。预览功能还在调整，建议备份重要数据，用作品副本测试。
+从 Windows 1.7.4 升级前，请先保存草稿并导出重要作品和会话。在「设置 → 软件更新」中检查更新，也可退出程序后手动覆盖安装。系统安装项仍叫 Character Editor。正式版和预览版各自保存资料、检查更新。切换版本前请先从原版本导出作品，保留备份。
 
 Android 1.6.0 及更早版本涉及签名变更。卸载前请按[旧版升级指南](https://bairimengshe.com/#upgrade)把备份复制到应用目录外，并确认文件可用。
 
@@ -23,13 +24,13 @@ Android 1.6.0 及更早版本涉及签名变更。卸载前请按[旧版升级�
 
 ### 核对下载文件
 
-在官网下载按钮下展开「SHA-256」并复制校验值。也可以通过[版本索引](https://bairimengshe.com/releases.json)查看每个平台的文件名、大小和校验值。请区分正式版和预览版。
+在官网下载按钮下展开「SHA-256」并复制校验值。也可以通过[版本索引](https://bairimengshe.com/releases.json)查看每个平台的文件名、大小和校验值。请按平台和通道核对。版本索引优先使用平台的 `version`，缺省时才使用通道版本。
 
 在 Windows 的下载目录打开 PowerShell，按实际文件名执行对应的一行。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\CharacterEditor-2.0.0-alpha.4-Windows-x64-setup.exe'
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\CharacterEditor-2.0.0-alpha.4-Android-arm64.apk'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\CharacterEditor-2.0.0-Windows-x64-setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\CharacterEditor-1.7.4-Android-arm64.apk'
 ```
 
 将输出的 `Hash` 与官网对应平台的完整校验值比对，忽略字母大小写。如果不一致，请先停止安装，从官网重新下载。
