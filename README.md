@@ -4,11 +4,11 @@
 
 | 下载 | 版本 | 适用场景 |
 | --- | --- | --- |
-| [Windows x64 正式版](https://bairimengshe.com/#download) | 2.0.0 | 日常创作、角色对话、社区、游戏与媒体工作台 |
-| [Android ARM64 正式版](https://bairimengshe.com/#download) | 1.7.4 | 沿用手机正式版的资料和更新通道 |
-| [独立预览版](https://bairimengshe.com/#alpha) | 2.0.0-alpha.4 | Android 试用 2.0，Windows 访问此前的预览版资料 |
+| [Windows x64 正式版](https://bairimengshe.com/#download) | 2.0.1 | 角色创作、对话、社区、游戏与媒体工作台 |
+| [Android ARM64 正式版](https://bairimengshe.com/#download) | 2.0.1 | 竖屏首页、独立页面、右滑返回与本机创作 |
+| [独立预览版](https://bairimengshe.com/#alpha) | 2.0.0-alpha.4 | 继续使用独立的预览版资料与更新通道 |
 
-从 Windows 1.7.4 升级前，请先保存草稿并导出重要作品和会话。在「设置 → 软件更新」中检查更新，也可退出程序后手动覆盖安装。系统安装项仍叫 Character Editor。正式版和预览版各自保存资料、检查更新。切换版本前请先从原版本导出作品，保留备份。
+Windows 和 Android 正式版都换上了「一页成舟」图标。更新前请保存草稿，导出重要作品和会话。Windows 2.0.0 和 Android 1.7.4 用户可在「设置 → 软件更新」中检查更新，也可以退出应用后手动覆盖安装。Windows 的系统安装项仍叫 Character Editor。正式版和预览版各自保存资料、检查更新，切换前请保留原版本的导出备份。
 
 Android 1.6.0 及更早版本涉及签名变更。卸载前请按[旧版升级指南](https://bairimengshe.com/#upgrade)把备份复制到应用目录外，并确认文件可用。
 
@@ -29,8 +29,8 @@ Android 1.6.0 及更早版本涉及签名变更。卸载前请按[旧版升级�
 在 Windows 的下载目录打开 PowerShell，按实际文件名执行对应的一行。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\CharacterEditor-2.0.0-Windows-x64-setup.exe'
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\CharacterEditor-1.7.4-Android-arm64.apk'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\CharacterEditor-2.0.1-Windows-x64-setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\CharacterEditor-2.0.1-Android-arm64.apk'
 ```
 
 将输出的 `Hash` 与官网对应平台的完整校验值比对，忽略字母大小写。如果不一致，请先停止安装，从官网重新下载。
