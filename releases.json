@@ -8,10 +8,10 @@
       "sha256": "0915ceb99375a9b0ffc809bd97022e82d6fc8c68274585f30635749a52eabd0b"
     },
     "android": {
-      "version": "2.0.1",
-      "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/2.0.1/CharacterEditor-2.0.1-Android-arm64.apk",
-      "bytes": 35216738,
-      "sha256": "39373d0f89ebc1993edb64eea66c43bf965f609c075ef051f9be01769ae31fc2"
+      "version": "2.0.2",
+      "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/2.0.2/CharacterEditor-2.0.2-Android-arm64.apk",
+      "bytes": 35216978,
+      "sha256": "b381cbb52aeaa49734ea3234e46ac4151a0256ce112542d947b09e9873daa9cc"
     }
   },
   "alpha": {

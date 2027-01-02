@@ -1,8 +1,8 @@
 {
-  "version": "2.0.1",
-  "notes": "# 白日梦社 2.0.1 · Windows 与 Android\n\n\n## 升级前\n\n请先保存草稿，导出重要资源和会话，并关闭正在运行的应用。从 Windows 2.0.0 或 Android 1.7.4 升级，请在「设置 → 软件更新」中检查更新，或直接覆盖安装同平台正式版。无需卸载旧版。Windows 安装项仍叫 Character Editor。独立预览版的资料不会自动合并到正式版。\n\n## 这次的变化\n\n- Windows 和 Android 正式版换上了新的纸船图标。看板娘也会出现在助手和 Windows 悬浮助手里。\n- 手机首页把角色卡、世界书、预设、正则和游戏卡排成单列。底栏中间的「＋」可在本机新建资源，联网时进入投稿。点头像可以进入个人中心与设置。\n- 在文件、创作、游玩和设置里，从内容区向右滑动可逐层返回。打开文件预览和最近编辑后，返回时能找回原来的列表位置。输入、选字和画布操作保留原有手势。\n- 优化手机私信、电台、对话输入、横屏和大字号布局。在线角色有草稿时，离开前会先确认。\n- 从 Android 1.7.4 升级后，还可以使用新版创作工作台、AI 助手、分支对话和社区游玩库。在线作品每次进入都会联网验证权限。独立插件和模型服务的可用范围取决于设备和本机配置。\n\n[下载与升级指南](https://bairimengshe.com/#upgrade)",
-  "pub_date": "2027-01-01T18:42:16.076Z",
-  "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/2.0.1/CharacterEditor-2.0.1-Android-arm64.apk",
-  "sha256": "39373d0f89ebc1993edb64eea66c43bf965f609c075ef051f9be01769ae31fc2",
+  "version": "2.0.2",
+  "notes": "# 白日梦社 Android 2.0.2\n\n\n## 修复顶部留白\n\n修复部分手机上状态栏和搜索栏之间多出一整条空白的问题。竖屏时，搜索栏紧接状态栏下方。横屏时，界面会为摄像头挖孔和系统导航键留出空间。\n\n## 如何升级\n\n请先保存草稿并备份重要资料。使用 Android 2.0.1 正式版的用户可以直接覆盖安装，无需卸载。Windows 正式版保持 2.0.1。\n\n[下载与升级指南](https://bairimengshe.com/#upgrade)",
+  "pub_date": "2027-01-02T05:28:31.997Z",
+  "url": "https://pub-574cb9a14cd54d07bf69c82e02931fa3.r2.dev/stable/2.0.2/CharacterEditor-2.0.2-Android-arm64.apk",
+  "sha256": "b381cbb52aeaa49734ea3234e46ac4151a0256ce112542d947b09e9873daa9cc",
   "arch": "arm64-v8a"
 }
